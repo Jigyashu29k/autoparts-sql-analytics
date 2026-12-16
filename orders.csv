@@ -1,0 +1,4 @@
+order_id,order_date,status,customer_name,staff_name,total_value
+1,2025-10-01,Completed,Amit Sharma,Mark Taylor,175.48
+2,2025-10-02,Completed,Sara Lee,Nina Patel,228
+3,2025-10-03,Pending,John Brown,Mark Taylor,90.50
